@@ -6,7 +6,7 @@ Alignments are made by:
 
 The core alignment functions represent restriction maps as an ordered `vector` of `int`'s. The alignment's are built by an ordered listing of `MatchedChunk`'s, which has a query `Chunk` matched to a ref `Chunk`. Each `Chunk` is simply a start & end index into the restriction map `vector`. 
 
-The `AlignTask` stores whether the query restriction map is forward or not. The indices of the query `Chunks` are initially computed with select to the raw int vector. If the query restriction_map is reverse, the indices are with respect to the reversed restriction map `vector`. Therefore, before outputting a reverse alignment, the indices of the query chunks are remapped to the indices of the original query in the forward orientation.
+The `AlignTask` stores whether the query restriction map is forward or not. The indices of the query `Chunks` are initially computed with respect to the raw int vector. If the query restriction_map is reverse, the indices are with respect to the reversed restriction map `vector`. Therefore, before outputting a reverse alignment, the indices of the query chunks are remapped to the indices of the original query in the forward orientation.
 
 In the alignment itself, the `MatchedChunk`'s representing the alignment are always presented in the forward orientation of the reference.
 
