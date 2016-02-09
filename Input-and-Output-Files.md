@@ -42,13 +42,13 @@ Here are the meanings of the columns:
 1. query_miss_rate: The fraction of unmatched restriction sites in the query
 1. ref_miss_rate: The fraction of unmatched restriction sites in the reference
 1. total_score: The total alignment score
-1. total_rescaled_score: The total alignment score, after rescaling the query to 1. the length of the reference
+1. total_rescaled_score: The total alignment score, after rescaling the query to the length of the reference
 1. m_score: The M-score of the alignment
-1. p_val: The p-value of the alignment from the permutation test (if permutation 1.  is enabled)
+1. p_val: The p-value of the alignment from the permutation test (if permutation is is enabled)
 1. sizing_score: The sizing score component of the total_score
 1. sizing_score_rescaled: The sizing score component of the total_rescaled_score
-1. query_scaling_factor: The scaling factor applied to the query fragments so the 1. l interior length of the query matches the length of the reference
-1. num_interior_chunks: The number of interior (non-boundary) chunks in the a1. ment
+1. query_scaling_factor: The scaling factor applied to the query fragments so the interior length of the query matches the length of the reference
+1. num_interior_chunks: The number of interior (non-boundary) chunks in the alignment
 1. score_per_inner_chunk: The total_rescaled_score per interior chunk.
 1. chunk_string: The alignment pattern (see below) 
 1. score_string: The score components per chunk
